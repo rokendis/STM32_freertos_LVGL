@@ -147,7 +147,7 @@ void StartTask02(void *argument)
   /* Infinite loop */
   for(;;)
   {
-    osDelay(100);
+    osDelay(200);
     HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_8);
   }
   /* USER CODE END StartTask02 */
